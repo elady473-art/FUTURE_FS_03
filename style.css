@@ -1,0 +1,88 @@
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+        :root {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .hero-bg {
+            transition: transform 0.3s ease-out;
+        }
+
+        .section-card {
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .section-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px -12px rgba(220, 38, 38, 0.25);
+        }
+
+        .program-image {
+            transition: transform 1.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(70px);
+            transition: all 1.2s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -6px;
+            left: 0;
+            background-color: #dc2626;
+            transition: width 0.4s ease;
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .contact-input {
+            background-color: #111827;
+            border: 1px solid #374151;
+            transition: all 0.3s;
+        }
+
+        .contact-input:focus {
+            border-color: #dc2626;
+            box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.15);
+        }
+
+        .social-icon {
+    color: white;
+    transition: all 0.3s ease;
+}
+
+/* ICON STYLE */
+.social-icon i {
+    transition: all 0.3s ease;
+}
+
+
+.social-icon:hover {
+    background-color: #dc2626; /* red */
+    transform: translateY(-4px);
+}
+
+
+.social-icon:hover i {
+    transform: scale(1.3) translateY(-2px);
+}
+.social-icon:active {
+    transform: scale(0.9);
+}

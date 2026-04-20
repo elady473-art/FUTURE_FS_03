@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POWERHOUSE Gym | Elite Fitness Addis Ababa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body class="min-h-screen bg-black text-white">
+
+    <!-- Promo Banner -->
+    <div class="bg-gradient-to-r from-red-600 to-red-700 py-3 text-center text-sm font-semibold">
+        New Member Special: 30% OFF First Month + FREE Personal Training Session
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-5">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <i class="fas fa-dumbbell text-4xl text-red-600"></i>
+                    <span class="text-3xl font-black tracking-tighter">POWERGYM</span>
+                </div>
+
+                <div class="hidden md:flex items-center gap-9 text-sm font-medium">
+                    <a href="#home" class="nav-link hover:text-red-600 transition-colors">Home</a>
+                    <a href="#programs" class="nav-link hover:text-red-600 transition-colors">Programs</a>
+                    <a href="#facilities" class="nav-link hover:text-red-600 transition-colors">Facilities</a>
+                    <a href="#trainers" class="nav-link hover:text-red-600 transition-colors">Trainers</a>
+                    <a href="#membership" class="nav-link hover:text-red-600 transition-colors">Membership</a>
+                    <a href="#contact" class="nav-link hover:text-red-600 transition-colors">Contact</a>
+                </div>
+
+                <button onclick="showJoinDialog()"
+                    class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded-full font-semibold transition-all">
+                    Join Now
+                </button>
+
+                <button id="mobile-menu-btn" class="md:hidden text-3xl text-white">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div id="hero-bg" class="absolute inset-0 hero-bg">
+            <img src="ww.jpg">
+            <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-7xl lg:text-8xl font-black leading-none mb-6">
+                UNLEASH YOUR<br><span class="text-red-600">INNER STRENGTH</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-2xl mx-auto mb-10">
+                Premium fitness in Addis Ababa with world-class equipment, expert coaches, and a motivating community.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <button onclick="showJoinDialog()"
+                    class="bg-red-600 hover:bg-red-700 px-12 py-5 rounded-2xl text-lg font-semibold flex items-center gap-3 transition-all">
+                    Start Free Trial <i class="fas fa-arrow-right"></i>
+                </button>
+                <button onclick="document.getElementById('membership').scrollIntoView({behavior:'smooth'})"
+                    class="border-2 border-white hover:bg-white hover:text-black px-12 py-5 rounded-2xl text-lg font-semibold transition-all">
+                    View Membership
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMS SECTION - Alternating with Scroll Movement -->
+    <section id="programs" class="py-28 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black mb-4">Training Programs</h2>
+                <p class="text-gray-400 text-xl">Choose your path to greatness</p>
+            </div>
+
+            <div class="space-y-28">
+                <!-- Program 1: Image Left -->
+                <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+                    <div class="overflow-hidden rounded-3xl">
+                        <img src="pm.jpg" class="program-image w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h3 class="text-4xl font-bold mb-4">Strength & Power Training</h3>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            Build serious muscle and functional strength using Olympic lifts, compound movements, and
+                            progressive overload.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center gap-3"><i class="fas fa-check text-red-600"></i> Olympic
+                                Lifting</div>
+                            <div class="flex items-center gap-3"><i class="fas fa-check text-red-600"></i> Hypertrophy
+                                Focus</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program 2: Image Right -->
+                <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+                    <div class="md:order-2 overflow-hidden rounded-3xl">
+                        <img src="wwww.jpg" class="program-image w-full h-full object-cover">
+                    </div>
+                    <div class="md:order-1">
+                        <h3 class="text-4xl font-bold mb-4">CrossFit & HIIT Conditioning</h3>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            High-intensity functional training that builds strength, endurance, agility, and mental
+                            toughness.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center gap-3"><i class="fas fa-check text-red-600"></i> Daily WODs
+                            </div>
+                            <div class="flex items-center gap-3"><i class="fas fa-check text-red-600"></i> Group Energy
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program 3: Image Left -->
+                <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+                    <div class="overflow-hidden rounded-3xl">
+                        <img src="mmww.jpg" class="program-image w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h3 class="text-4xl font-bold mb-4">Personal Training</h3>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            One-on-one coaching with certified trainers who create custom programs tailored to your
+                            exact goals.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center gap-3"><i class="fas fa-check text-red-600"></i> Custom Plans
+                            </div>
+                            <div class="flex items-center gap-3"><i class="fas fa-check text-red-600"></i> Progress
+                                Tracking</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITIES -->
+    <section id="facilities" class="py-28 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black mb-4">World-Class Facilities</h2>
+                <p class="text-gray-400 text-xl">Everything you need to train at the highest level</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="section-card bg-zinc-900 rounded-4xl overflow-hidden">
+                    <img src="mww.jpg" width="100%">
+                    <div class="p-8">
+                        <h3 class="text-3xl font-bold mb-3">Main Training Floor</h3>
+                        <class="text-gray-400">Olympic platforms, cable machines, free weights & functional area
+                            <br>
+                            <center>
+                                <ol>
+                                    <li> Atletics</li>
+                                    <li> Yoga</li>
+                                    <li> Push up</li>
+                                    <li> Pullup</li>
+                                    <li> Rope roll</li>
+                                    <li> Situp</li>
+                                    <li> Squat</li>
+                                </ol>
+                            </center>
+                            </p>
+                            <br>
+
+                    </div>
+                    <div class="section-card bg-zinc-900 rounded-2xl p-8 flex gap-5">
+                        <img src="mnb.jpg" class="rounded-3xl w-1/3 object-cover" width="100%">
+                        <h4 class="text-2xl font-bold">Team collaboration</h4>
+                        <p class="text-gray-400 mt-2">repeatable and long time </p>
+
+                    </div>
+                    <b>WITH SPECIAL TREATEMENTS AND OFFER</b>
+                </div>
+                <div class="space-y-10">
+                    <div class="section-card bg-zinc-900 rounded-2xl p-8 flex gap-5">
+                        <img src="gg.jpg" class="rounded-2xl w-1/3 object-cover">
+                        <div>
+                            <h4 class="text-2xl font-bold">Recovery Lounge</h4>
+                            <p class="text-gray-400 mt-2">Sauna, cold plunge, massage & stretching zone</p>
+                        </div>
+                    </div>
+                    <div class="section-card bg-zinc-900 rounded-2xl p-8 flex gap-5">
+                        <img src="many g.jpg" class="rounded-2xl w-1/3 object-cover">
+                        <div>
+                            <h4 class="text-2xl font-bold">Group Studio</h4>
+                            <p class="text-gray-400 mt-2">Daily classes: HIIT, Yoga, Boxing, Spin & more</p>
+                        </div>
+                    </div>
+                    <div class="section-card bg-zinc-900 rounded-2xl p-8 flex gap-5">
+                        <img src="wn.jpg" class="rounded-2xl w-1/3 object-cover">
+                        <div>
+                            <h4 class="text-2xl font-bold">peronal push</h4>
+                            <p class="text-gray-400 mt-2">Daily classes: squats, Boxing, Spin & more</p>
+                        </div>
+                    </div>
+                    <div class="section-card bg-zinc-900 rounded-2xl p-8 flex gap-6">
+                        <img src="pu.jpg" class="rounded-2xl w-1/3 object-cover">
+                        <div>
+                            <h4 class="text-2xl font-bold">couples train</h4>
+                            <p class="text-gray-400 mt-2">Daily classes: HIIT, Yoga, pushup,athletics & more</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section id="trainers" class="py-28 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black mb-4">Meet Our Expert Trainers</h2>
+                <p class="text-gray-400 text-xl">Certified professionals dedicated to your success</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="ccg.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Liza Steel</h4>
+                    <p class="text-red-600">Fitness Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">5+ years • body fitness</p>
+                </div>
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="c.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Marcus Power</h4>
+                    <p class="text-red-600">CrossFit Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">Level 3 Certified Trainer</p>
+                </div>
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="ggc.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Nina Thunder</h4>
+                    <p class="text-red-600">Athletic Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">Ex-Pro Athlete</p>
+                </div>
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="m.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Jake Force</h4>
+                    <p class="text-red-600">Nutrition Expert</p>
+                    <p class="text-sm text-gray-400 mt-4">Sports Dietitian</p>
+                </div>
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="mn.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Andres paul</h4>
+                    <p class="text-red-600">Strength Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">15+ years • expert in box</p>
+                </div>
+
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="wc.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">maria lue</h4>
+                    <p class="text-red-600">yoga Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">3+ years </p>
+                </div>
+
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="ccgg.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Sara nayen</h4>
+                    <p class="text-red-600">Gymnastics Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">10+ years • Gymnastics Specialist</p>
+                </div>
+
+                <div class="section-card text-center bg-zinc-900 rounded-3xl p-8">
+                    <img src="gc.jpg" class="w-40 h-40 mx-auto rounded-2xl object-cover mb-6">
+                    <h4 class="font-bold text-2xl">Catrina Mash</h4>
+                    <p class="text-red-600">Box Coach</p>
+                    <p class="text-sm text-gray-400 mt-4">5+ years </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section id="membership" class="py-28 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black mb-4">Membership Plans</h2>
+                <p class="text-gray-400 text-xl">Flexible options for every goal</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="section-card bg-zinc-900 border border-zinc-800 rounded-3xl p-10">
+                    <h3 class="text-3xl font-bold mb-6">Basic</h3>
+                    <div class="text-6xl font-black mb-8">$49 <span
+                            class="text-base font-normal text-gray-400">/month</span></div>
+                    <ul class="space-y-4 mb-10 text-gray-300">
+                        <li>24/7 Gym Access</li>
+                        <li>Full Equipment Use</li>
+                        <li>Mobile App</li>
+                    </ul>
+                    <button onclick="showJoinDialog()"
+                        class="w-full py-5 bg-zinc-800 hover:bg-zinc-700 rounded-2xl font-semibold">Choose
+                        Basic</button>
+                </div>
+
+                <div
+                    class="section-card bg-gradient-to-br from-red-600 to-red-800 rounded-3xl p-10 relative scale-105 shadow-2xl">
+                    <div
+                        class="absolute -top-5 left-1/2 -translate-x-1/2 bg-white text-red-600 px-8 py-2 rounded-full text-sm font-bold">
+                        MOST POPULAR</div>
+                    <h3 class="text-3xl font-bold mb-6">Pro</h3>
+                    <div class="text-6xl font-black mb-8">$99 <span
+                            class="text-base font-normal text-red-200">/month</span></div>
+                    <ul class="space-y-4 mb-10 text-white">
+                        <li>Unlimited Group Classes</li>
+                        <li>Recovery Lounge Access</li>
+                        <li>2 Guest Passes Monthly</li>
+                    </ul>
+                    <button onclick="showJoinDialog()"
+                        class="w-full py-5 bg-white text-red-600 hover:bg-gray-100 rounded-2xl font-semibold">Join
+                        Pro</button>
+                </div>
+
+                <div class="section-card bg-zinc-900 border border-zinc-800 rounded-3xl p-10">
+                    <h3 class="text-3xl font-bold mb-6">Elite</h3>
+                    <div class="text-6xl font-black mb-8">$199 <span
+                            class="text-base font-normal text-gray-400">/month</span></div>
+                    <ul class="space-y-4 mb-10 text-gray-300">
+                        <li>8 Personal Training Sessions</li>
+                        <li>Custom Nutrition Plan</li>
+                        <li>Priority Booking</li>
+                    </ul>
+                    <button onclick="showJoinDialog()"
+                        class="w-full py-5 bg-zinc-800 hover:bg-zinc-700 rounded-2xl font-semibold">Go Elite</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div id="hero-bg" class="absolute inset-0 hero-bg">
+            <img src="sh.jpg" width="100%">
+            <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-black leading-none mb-6">
+                We are here for you<br><span class="text-red-600">with your interest</span>
+            </h1>
+            <p class="text-l md:text-xl text-gray-300 max-w-2xl mx-auto mb-10">
+                you can get us with discount amount and high level standard with trusted coaches and guidance.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <button onclick="showJoinDialog()"
+                    class="bg-red-600 hover:bg-red-700 px-12 py-5 rounded-2xl text-lg font-semibold flex items-center gap-3 transition-all">
+                    Click to Join us Today<i class="fas fa-arrow-right"></i>
+                </button>
+                <button onclick="document.getElementById('membership').scrollIntoView({behavior:'smooth'})"
+                    class="border-2 border-white hover:bg-white hover:text-black px-12 py-5 rounded-2xl text-lg font-semibold transition-all">
+                    Learn more
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-28 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <div class="flex items-center gap-3 mb-8">
+                        <i class="fas fa-dumbbell text-5xl text-red-600"></i>
+                        <span class="text-4xl font-black tracking-tighter">POWERHOUSE</span>
+                    </div>
+                    <p class="text-gray-400 text-lg max-w-md">
+                        Transform your body, transform your life.<br>
+                        Join the elite fitness community and unleash your true potential.
+                    </p>
+                    <div class="mt-12 flex gap-4">
+                        <a href="https://www.instagram.com/emu_ti_24?igsh=MTExdGk1MGd5anM0Ng=="
+                            class="social-icon w-12 h-12 bg-zinc-900 rounded-full flex items-center justify-center text-2xl"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/p/18PwFFNKdX/"
+                            class="social-icon w-12 h-12 bg-zinc-900 rounded-full flex items-center justify-center text-2xl"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@eladymaster_lady?si=t6YbqDTJKAmvi_Ng"
+                            class="social-icon w-12 h-12 bg-zinc-900 rounded-full flex items-center justify-center text-2xl"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="bg-zinc-900 rounded-3xl p-10">
+                    <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+                    <div class="space-y-6">
+                        <input type="text" placeholder="Your Name" class="contact-input w-full px-6 py-5 rounded-2xl">
+                        <input type="email" placeholder="Email Address"
+                            class="contact-input w-full px-6 py-5 rounded-2xl">
+                        <textarea placeholder="Your Message" rows="6"
+                            class="contact-input w-full px-6 py-5 rounded-3xl resize-none"></textarea>
+                        <button onclick="alert('Thank you! Your message has been received.')"
+                            class="w-full bg-red-600 hover:bg-red-700 py-6 rounded-2xl font-bold text-lg">
+                            SEND MESSAGE
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER - EXACTLY LIKE YOUR IMAGE -->
+    <footer class="bg-black border-t border-zinc-800 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-5 gap-10">
+                <!-- Logo + Tagline -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="text-4xl font-black text-red-600">POWER</span>
+                        <span class="text-4xl font-black">GYM</span>
+                    </div>
+                    <p class="text-gray-400 text-sm max-w-xs">
+                        Transform your body, transform your life.<br>
+                        Join the elite fitness community and unleash your true potential.
+                    </p>
+                    <div class="flex gap-4 mt-8">
+                        <a href="https://www.linkedin.com/in/emebet-mesfin-780483358?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            class="social-icon w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/share/1DSS7ZdVP2/"
+                            class="social-icon w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://github.com/elady473-art"
+                            class="social-icon w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com/@eladymaster_lady?si=t6YbqDTJKAmvi_Ng"
+                            class="social-icon w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="font-bold text-sm mb-5 text-white">COMPANY</h4>
+                    <div class="space-y-3 text-sm text-gray-400">
+                        <a href="#" class="footer-link block">About Us</a>
+                        <a href="#" class="footer-link block">Our Team</a>
+                        <a href="#" class="footer-link block">Careers</a>
+                        <a href="#" class="footer-link block">Press</a>
+                    </div>
+                </div>
+
+                <!-- Programs -->
+                <div>
+                    <h4 class="font-bold text-sm mb-5 text-white">PROGRAMS</h4>
+                    <div class="space-y-3 text-sm text-gray-400">
+                        <a href="#" class="footer-link block">Personal Training</a>
+                        <a href="#" class="footer-link block">Group Classes</a>
+                        <a href="#" class="footer-link block">Online Coaching</a>
+                        <a href="#" class="footer-link block">Nutrition</a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <h4 class="font-bold text-sm mb-5 text-white">RESOURCES</h4>
+                    <div class="space-y-3 text-sm text-gray-400">
+                        <a href="#" class="footer-link block">Blog</a>
+                        <a href="#" class="footer-link block">Success Stories</a>
+                        <a href="#" class="footer-link block">FAQs</a>
+                        <a href="#" class="footer-link block">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="font-bold text-sm mb-5 text-white">LEGAL</h4>
+                    <div class="space-y-3 text-sm text-gray-400">
+                        <a href="#" class="footer-link block">Privacy Policy</a>
+                        <a href="#" class="footer-link block">Terms of Service</a>
+                        <a href="#" class="footer-link block">Cookies</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="border-t border-zinc-800 mt-16 pt-8 text-center text-xs text-gray-500">
+                © 2026 PowerGym. All rights reserved. Built for champions.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Join Dialog -->
+    <div id="join-dialog" class="hidden fixed inset-0 bg-black/90 z-[100] flex items-center justify-center p-4">
+        <div class="bg-zinc-900 rounded-3xl p-12 max-w-md w-full text-center">
+            <h2 class="text-4xl font-black mb-4">Ready to Join?</h2>
+            <div class="bg-zinc-900 rounded-3xl p-10">
+                <h2 class="text-3xl font-bold mb-8">Fill Necessary Info</h2>
+                <div class="space-y-6">
+                    <input type="text" placeholder="Your Name" class="contact-input w-full px-6 py-5 rounded-2xl">
+                    <input type="email" placeholder="Email Address" class="contact-input w-full px-6 py-5 rounded-2xl">
+                    <textarea placeholder="phone"
+                        class="contact-input w-full px-6 py-5 rounded-3xl resize-none"></textarea>
+                    <button onclick="alert('Thank you! Your message has been received.')"
+                        class="w-full bg-red-600 hover:bg-red-700 py-6 rounded-2xl font-bold text-lg">
+                        Submit
+                    </button>
+                </div>
+            </div>
+            <p class="text-gray-400 mb-8">Get 30% off your first month + Free Personal Training</p>
+            <button onclick="hideJoinDialog()"
+                class="w-full bg-red-600 hover:bg-red-700 py-6 rounded-2xl font-bold text-xl">Claim Offer Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
